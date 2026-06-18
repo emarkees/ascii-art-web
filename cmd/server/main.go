@@ -1,13 +1,14 @@
 package main
 
 import (
+	"fmt"
 	"net/http"
 
-	"github.com/go-chi/chi/v5"
+	"github.com/emarkees/internal/routes"
 )
 
 func main() {
-	r := chi.NewRouter()
+	r := routes.Routers()
 
 	http.ListenAndServe(":3000", r)
 }
